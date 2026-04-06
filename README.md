@@ -1,4 +1,4 @@
-# commit-grader
+# GitSage
 
 A CLI tool that grades git commit messages against the actual diff using a local LLM (Ollama).
 
@@ -24,7 +24,7 @@ ollama serve
 
 Change the model in `config.py` if needed:
 ```python
-MODEL = "llama3"
+MODEL = "phi3"
 ```
 
 ---
